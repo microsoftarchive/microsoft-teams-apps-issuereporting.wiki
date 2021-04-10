@@ -1,1 +1,1 @@
-For more information, please visit: https://docs.microsoft.com/en-us/powerapps/teams/issue-reporting#issue-reporting-app 
+For more information, please visit: https://docs.microsoft.com/en-us/powerapps/teams/issue-reporting
